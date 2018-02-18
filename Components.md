@@ -9,7 +9,8 @@
 - Raspberry Pi Screens (Max 3.5")
   - [https://thepihut.com/collections/raspberry-pi-screens](https://thepihut.com/collections/raspberry-pi-screens) 
   - [https://www.pi-supply.com/product-category/displays/](https://www.pi-supply.com/product-category/displays/)
-- [ATX motherboard switch for the GPIO 5 & 6](url)
+- ATX motherboard switch for the GPIO 5 & 6
+  - [On Ebay](https://www.ebay.de/itm/Power-ON-SW-Switch-Schalter-Anschluss-Kabel-ATX-Mainboard-Motherboard-PC-Gehause/322849791423?hash=item4b2b58ddbf:g:L~AAAOSwbihZ3JEP)
 - HDD
 - Power Supply
   - Adapter Chips
