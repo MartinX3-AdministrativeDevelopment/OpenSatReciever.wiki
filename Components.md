@@ -11,7 +11,8 @@
   - [https://www.pi-supply.com/product-category/displays/](https://www.pi-supply.com/product-category/displays/)
 - ATX motherboard switch for the GPIO 5 & 6
   - [On Ebay](https://www.ebay.de/itm/Power-ON-SW-Switch-Schalter-Anschluss-Kabel-ATX-Mainboard-Motherboard-PC-Gehause/322849791423?hash=item4b2b58ddbf:g:L~AAAOSwbihZ3JEP)
-- HDD
+- Lochblech mit M2.5 Schraublöchern 
+- HDD for things like PVR
 - Power Supply
   - Adapter Chips
 
