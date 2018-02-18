@@ -11,3 +11,4 @@
 - [PINN](https://github.com/procount/pinn)
 - [LibreElec](https://libreelec.tv/downloads/)
   - [KodiDisplayInfo](https://github.com/bjoern-reichert/KodiDisplayInfo)
+  - [LCD-Driver](https://github.com/goodtft/LCD-show)
