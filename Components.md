@@ -10,4 +10,4 @@
 #### Software
 - [PINN](https://github.com/procount/pinn)
 - [LibreElec](https://libreelec.tv/downloads/)
- - [KodiDisplayInfo](https://github.com/bjoern-reichert/KodiDisplayInfo)
+  - [KodiDisplayInfo](https://github.com/bjoern-reichert/KodiDisplayInfo)
