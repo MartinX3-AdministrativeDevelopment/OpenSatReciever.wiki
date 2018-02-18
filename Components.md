@@ -16,6 +16,7 @@
 - HDD for things like PVR
 - Power Supply
   - Adapter Chips
+- Mounting Board?
 
 #### Software
 - [PINN](https://github.com/procount/pinn)
