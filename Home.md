@@ -1,3 +1,3 @@
 Welcome to the OpenSatReciever wiki!
 
-Components
+On the right side, you see a sidebar with the wikipages.
