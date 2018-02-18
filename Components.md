@@ -7,7 +7,7 @@
 - DVB-S2 Receiver (Sat-Tuner to USB)
   - [TechnoTrend TT-connect S2-4600](https://linuxtv.org/wiki/index.php/TechnoTrend_TT-connect_S2-4600)
 - Raspberry Pi Screens
-  - [](https://thepihut.com/collections/raspberry-pi-screens) (Max 3.5")
+  - [https://thepihut.com/collections/raspberry-pi-screens](https://thepihut.com/collections/raspberry-pi-screens) (Max 3.5")
   - [https://www.pi-supply.com/product-category/displays/](https://www.pi-supply.com/product-category/displays/)
 
 #### Software
