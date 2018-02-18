@@ -9,7 +9,7 @@
 - Raspberry Pi Screens (Max 3.5")
   - [https://thepihut.com/collections/raspberry-pi-screens](https://thepihut.com/collections/raspberry-pi-screens) 
   - [https://www.pi-supply.com/product-category/displays/](https://www.pi-supply.com/product-category/displays/)
-- Power Button
+- [ATX motherboard switch for the GPIO 5 & 6](url)
 - HDD
 - Power Supply
   - Adapter Chips
