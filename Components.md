@@ -6,3 +6,8 @@
   - Lan Cable Cat. 6a
 - DVB-S2 Receiver (Sat-Tuner to USB)
   - [TechnoTrend TT-connect S2-4600](https://linuxtv.org/wiki/index.php/TechnoTrend_TT-connect_S2-4600)
+
+#### Software
+- [PINN](https://github.com/procount/pinn)
+- [LibreElec](https://libreelec.tv/downloads/)
+ - [KodiDisplayInfo](https://github.com/bjoern-reichert/KodiDisplayInfo)
