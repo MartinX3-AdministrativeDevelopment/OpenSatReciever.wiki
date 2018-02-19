@@ -9,6 +9,7 @@
 - ATX Power Adapter
   - [Like this one](https://blog.adafruit.com/2017/07/28/power-your-pi-with-an-atx-psu-using-this-hat-piday/)
     - [Buy](https://www.tindie.com/products/tomtibbetts/piryte-mini-atx-psu-for-raspberry-pi/)
+    - [https://github.com/tomtibbetts/Mini-ATX-PSU](https://github.com/tomtibbetts/Mini-ATX-PSU)
 - DVB-S2 Receiver (Sat-Tuner to USB)
   - [TechnoTrend TT-connect S2-4600](https://linuxtv.org/wiki/index.php/TechnoTrend_TT-connect_S2-4600)
 - Raspberry Pi Screens (Max 3.5")
