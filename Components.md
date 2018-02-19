@@ -4,6 +4,8 @@
   - Samsung microSDXC EVO 64GB, UHS-I/Class 10
   - 1.5m HDMI Cable with golden connectors
   - Lan Cable Cat. 6a
+- Standoff Screws
+  - [Aluminium Standoff](https://www.pololu.com/product/1952)
 - ATX Power Adapter
   - [Like this one](https://blog.adafruit.com/2017/07/28/power-your-pi-with-an-atx-psu-using-this-hat-piday/)
 - DVB-S2 Receiver (Sat-Tuner to USB)
