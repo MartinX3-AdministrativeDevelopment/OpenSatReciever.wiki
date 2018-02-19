@@ -30,7 +30,7 @@
 #### Software
 - [PINN](https://github.com/procount/pinn)
 - [LibreElec](https://libreelec.tv/downloads/)
+  - [Mini-ATX-PSU](https://github.com/tomtibbetts/Mini-ATX-PSU)
   - [KodiDisplayInfo](https://github.com/bjoern-reichert/KodiDisplayInfo)
     - [Kodi Display Info](https://www.opendisplaycase.de/kodidisplayinfo.html)
     - [LCD-Driver](https://github.com/goodtft/LCD-show)
-  - [Mini-ATX-PSU](https://github.com/tomtibbetts/Mini-ATX-PSU)
