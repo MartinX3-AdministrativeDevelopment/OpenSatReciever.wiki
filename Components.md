@@ -13,14 +13,14 @@
   - [https://www.pi-supply.com/product-category/displays/](https://www.pi-supply.com/product-category/displays/)
 - ATX motherboard switch for the GPIO 5 & 6
   - [On Ebay](https://www.ebay.de/itm/Power-ON-SW-Switch-Schalter-Anschluss-Kabel-ATX-Mainboard-Motherboard-PC-Gehause/322849791423?hash=item4b2b58ddbf:g:L~AAAOSwbihZ3JEP)
-- Lochblech mit M2.5 (2,5mm) Schraublöchern
-- Winkelverbinder M2.5
 - HDD for things like PVR
 - Power Supply
   - ATX Power Adapter
     - [Mini-ATX-PSU](https://blog.adafruit.com/2017/07/28/power-your-pi-with-an-atx-psu-using-this-hat-piday/)
       - [Buy](https://www.tindie.com/products/tomtibbetts/piryte-mini-atx-psu-for-raspberry-pi/)
   - Adapter Chips
+- Lochblech mit M2.5 (2,5mm) Schraublöchern
+- Winkelverbinder M2.5
 - Schrauben
   - Schrauben M2.5
   - Muttern M2.5
