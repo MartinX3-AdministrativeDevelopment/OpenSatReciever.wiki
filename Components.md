@@ -18,9 +18,8 @@
 - HDD for things like PVR
 - Power Supply
   - ATX Power Adapter
-    - [Like this one](https://blog.adafruit.com/2017/07/28/power-your-pi-with-an-atx-psu-using-this-hat-piday/)
+    - [Mini-ATX-PSU](https://blog.adafruit.com/2017/07/28/power-your-pi-with-an-atx-psu-using-this-hat-piday/)
       - [Buy](https://www.tindie.com/products/tomtibbetts/piryte-mini-atx-psu-for-raspberry-pi/)
-      - [https://github.com/tomtibbetts/Mini-ATX-PSU](https://github.com/tomtibbetts/Mini-ATX-PSU)
   - Adapter Chips
 - Mounting Board?
 
@@ -30,3 +29,4 @@
   - [KodiDisplayInfo](https://github.com/bjoern-reichert/KodiDisplayInfo)
     - [Kodi Display Info](https://www.opendisplaycase.de/kodidisplayinfo.html)
     - [LCD-Driver](https://github.com/goodtft/LCD-show)
+    - [Mini-ATX-PSU](https://github.com/tomtibbetts/Mini-ATX-PSU)
